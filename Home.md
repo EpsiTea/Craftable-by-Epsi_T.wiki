@@ -1,1 +1,1 @@
-Coming soon! (Probably)
+Coming soon!
