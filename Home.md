@@ -7,7 +7,7 @@
 
 **IF THE RECIPE DOESN'T MENTION A VERSION, IT MEANS THAT IT HASN'T CHANGED FROM 0.2!**
 
-**IF YOU'RE LOOKING FOR A SPECIFIC RECIPE, PLEASE USE Ctrl + F!**
+**IF YOU'RE LOOKING FOR A SPECIFIC RECIPE, PLEASE USE Ctrl + F OR THE MENU ON THE RIGHT!**
 
 **IF YOU'RE FOR LOOKING FOR HOW TO CRAFT SOMETHING (PATTERN) IT'S NOT AVAILABLE HERE AS FOR NOW, PLEASE USE [JEI](https://www.curseforge.com/minecraft/mc-mods/jei)!**
 
@@ -282,7 +282,7 @@ You can smelt raw blocks into its normal variants!
 ### Diamond Nautilus Armor
 8 Diamond Blocks, 1 Golden Nautilus Armor
 
-# Sculk related Items
+# Sculk
 ### Sculk Catalyst
 8 Sculk, 1 Echo Shard
 ### Sculk Sensor
