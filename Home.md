@@ -247,8 +247,10 @@ _By "Small Decorative Item" I mean "blocks" (because technically they aren't blo
 1 Tall Grass
 ### Dry Tall Grass
 2 Dry Short Grasses
-### Dry Short Grasses (count: 1) [IN 0.2 HERE IS AN ERROR, IN FUTURE VERSIONS IT WILL BE FIXED!!]
+### Dry Short Grass (count: 1) [0.2] [IN 0.2 HERE IS AN ERROR, IN FUTURE VERSIONS IT WAS FIXED!!]
 2 Dry Tall Grasses
+### Dry Short Grass (count: 2) [0.3]
+1 Dry Tall Grass
 ### Frogspawn
 1 Slime Ball, 1 Lily Pad, 1 Water Bucket
 ### Spore Blossom (count: 2)
@@ -280,6 +282,12 @@ You can smelt raw blocks into its normal variants!
 ### Diamond Nautilus Armor
 8 Diamond Blocks, 1 Golden Nautilus Armor
 
-
+#Sculk related Items
+### Sculk Catalyst
+8 Sculk, 1 Echo Shard
+### Sculk Sensor
+5 Sculk, 1 Sculk Catalyst, 3 Redstones
+### Sculk Shrieker
+3 Bone Blocks, 5 Soul Sand, 1 Sculk Sensor 
 
 # Thanks for checking out the wiki! :)
