@@ -282,7 +282,7 @@ You can smelt raw blocks into its normal variants!
 ### Diamond Nautilus Armor
 8 Diamond Blocks, 1 Golden Nautilus Armor
 
-#Sculk related Items
+# Sculk related Items
 ### Sculk Catalyst
 8 Sculk, 1 Echo Shard
 ### Sculk Sensor
