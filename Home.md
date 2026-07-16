@@ -21,6 +21,8 @@
 2 Potatoes, 1 Fermented Spider Eye
 ### Glow Berries
 1 Sweet Berry, 1 Glowstone
+### Honey Bottle (Alt recipe)
+1 Glass bottle, 1 Honeycomb Block
 
 # Crafting Components
 ### Gunpowder (Count: 3)
@@ -282,7 +284,7 @@ You can smelt raw blocks into its normal variants!
 ### Diamond Nautilus Armor
 8 Diamond Blocks, 1 Golden Nautilus Armor
 
-# Sculk
+# Sculk Items
 ### Sculk Catalyst
 8 Sculk, 1 Echo Shard
 ### Sculk Sensor
