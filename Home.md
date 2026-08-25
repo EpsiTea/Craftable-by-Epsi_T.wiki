@@ -304,4 +304,8 @@ You can smelt raw blocks into its normal variants!
 ### Slime Ball [0.4]
 3 Magma Cream, 1 Water Bucket
 
+# Quick Crafts [0.4]
+### Bread (count: 9) [0.4]
+3 Hay Blocks
+
 # Thanks for checking out the wiki! :)
