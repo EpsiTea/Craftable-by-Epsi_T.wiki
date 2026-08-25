@@ -5,7 +5,7 @@
 
 **THIS WIKI MAY CONTAIN ERRORS/TYPOS, IT'S NOT FINISHED! IF YOU FIND THEM, OPEN AN ISSUE [HERE](https://github.com/Epsi1223/Fabric-Craftable-by-Epsi_T-26.X/issues)**
 
-**IF THE RECIPE DOESN'T MENTION A VERSION, IT MEANS THAT IT HASN'T CHANGED FROM 0.2!**
+**IF THE RECIPE DOESN'T MENTION A VERSION, IT MEANS THAT IT HAS REMAINED UNCHANGED SINCE 0.2! (IF THERE IS A PLUS SIGN NEXT TO A VERSION, IT MEANS THAT THE RECIPE IS AVAILABLE IN THAT VERSION AND ALL SUBSEQUENT VERSIONS.)**
 
 **IF YOU'RE LOOKING FOR A SPECIFIC RECIPE, PLEASE USE Ctrl + F OR THE MENU ON THE RIGHT!**
 
@@ -16,7 +16,9 @@
 
 # Food
 ### Enchanted Golden Apple
-6 Gold Blocks, 1 Apple, 1 Totem Of Undying, 1 Dragon Breath.
+6 Gold Blocks, 1 Apple, 1 Totem Of Undying, 1 Dragon Breath. [0.2-0.3]
+
+6 Gold Blocks, 1 Golden Apple, 1 Totem Of Undying, 1 Dragon Breath. [0.4+]
 ### Poisonous Potato
 2 Potatoes, 1 Fermented Spider Eye
 ### Glow Berries
@@ -86,7 +88,9 @@
 ### Totem Of Undying
 4 Gold Blocks, 4 Emeralds, 1 Nether Star
 ### Elytra
-6 Phantom Membranes, 1 End Rod, 1 End Crystal
+6 Phantom Membranes, 1 End Rod, 1 End Crystal [0.2-0.3]
+
+4 Phantom Membranes, 2 Strings, 1 Nether Star [0.4+]
 
 # Amethyst
 ### Budding Amethyst
@@ -266,7 +270,9 @@ You can recolor any tulip using the respective dye color!
 1 Splash Potion, 1 Dragon Breath
 
 # Infested Blocks
-You can turn any available (which are in vanilla minecraft) block to its infested variant using 1 spider eye + respective block.
+You can turn any available block (doesn't support modded ones) to its infested variant using 1 spider eye + respective block. [0.2-0.3]
+
+You can turn any avaible block (doesn't support modded ones) to its infested variant using 8 fermented spider eyes + respective block [0.4+]
 
 # Raw Blocks
 You can smelt raw blocks into its normal variants!
@@ -291,5 +297,11 @@ You can smelt raw blocks into its normal variants!
 5 Sculk, 1 Sculk Catalyst, 3 Redstones
 ### Sculk Shrieker [0.3]
 3 Bone Blocks, 5 Soul Sand, 1 Sculk Sensor 
+
+# Slime Items [0.4]
+### Magma Cream [0.4]
+3 Slime Balls, 1 Blaze Powder
+### Slime Ball [0.4]
+3 Magma Cream, 1 Water Bucket
 
 # Thanks for checking out the wiki! :)
