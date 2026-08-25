@@ -253,8 +253,8 @@ _By "Small Decorative Item" I mean "blocks" (because technically they aren't blo
 1 Tall Grass
 ### Dry Tall Grass
 2 Dry Short Grasses
-### Dry Short Grass (count: 1) [0.2] [IN 0.2 HERE IS AN ERROR, IN FUTURE VERSIONS IT WAS FIXED!!]
-2 Dry Tall Grasses
+### Dry Short Grass (count: 1) [0.2] 
+2 Dry Tall Grasses [It was a mistake]
 ### Dry Short Grass (count: 2) [0.3]
 1 Dry Tall Grass
 ### Frogspawn
