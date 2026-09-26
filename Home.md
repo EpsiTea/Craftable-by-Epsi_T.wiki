@@ -290,22 +290,22 @@ You can smelt raw blocks into its normal variants!
 ### Diamond Nautilus Armor
 8 Diamond Blocks, 1 Golden Nautilus Armor
 
-# Sculk Items [0.3]
-### Sculk Catalyst [0.3]
+# Sculk Items [0.3+]
+### Sculk Catalyst [0.3+]
 8 Sculk, 1 Echo Shard
-### Sculk Sensor [0.3]
+### Sculk Sensor [0.3+]
 5 Sculk, 1 Sculk Catalyst, 3 Redstones
-### Sculk Shrieker [0.3]
+### Sculk Shrieker [0.3+]
 3 Bone Blocks, 5 Soul Sand, 1 Sculk Sensor 
 
-# Slime Items [0.4]
-### Magma Cream [0.4]
+# Slime Items [0.4+]
+### Magma Cream [0.4+]
 3 Slime Balls, 1 Blaze Powder
-### Slime Ball [0.4]
+### Slime Ball [0.4+]
 3 Magma Cream, 1 Water Bucket
 
-# Quick Crafts [0.4]
-### Bread (count: 9) [0.4]
+# Quick Crafts [0.4+]
+### Bread (count: 9) [0.4+]
 3 Hay Blocks
 
 # Thanks for checking out the wiki! :)
