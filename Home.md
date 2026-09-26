@@ -9,7 +9,7 @@
 
 **IF YOU'RE LOOKING FOR A SPECIFIC RECIPE, PLEASE USE Ctrl + F OR THE MENU ON THE RIGHT!**
 
-**IF YOU'RE FOR LOOKING FOR HOW TO CRAFT SOMETHING (PATTERN) IT'S NOT AVAILABLE HERE AS FOR NOW, PLEASE USE [JEI](https://www.curseforge.com/minecraft/mc-mods/jei)!**
+**IF YOU'RE FOR LOOKING FOR HOW TO CRAFT SOMETHING (PATTERN) IT'S NOT AVAILABLE HERE AS FOR NOW, PLEASE USE [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) OR THE RECIPE BOOK!**
 
 # Chainmail Armor
 **iron chains** 
