@@ -23,7 +23,7 @@
 2 Potatoes, 1 Fermented Spider Eye
 ### Glow Berries
 1 Sweet Berry, 1 Glowstone
-### Honey Bottle (Alt recipe) [0.3]
+### Honey Bottle (Alt recipe) [0.3+]
 1 Glass bottle, 1 Honeycomb Block
 
 # Crafting Components
