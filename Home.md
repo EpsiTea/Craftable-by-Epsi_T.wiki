@@ -267,7 +267,7 @@ You can recolor any tulip using the respective dye color!
 ### Experience Bottle
 1 Splash Potion, 1 Dragon Breath
 
-# Infested Blocks
+# Infested Blocks [Turned OFF by default]
 You can turn any available block (doesn't support modded ones) to its infested variant using 1 spider eye + respective block. [0.2-0.3]
 
 You can turn any available block (doesn't support modded ones) to its infested variant using 8 fermented spider eyes + respective block [0.4+]
