@@ -201,7 +201,7 @@ Shelter: Oak Planks
 
 Skull: Bone Meal
 
-Scrape: Copper Axes [before 1.0]
+Scrape: Copper Axes [0.2 - 0.4a]
 
 Scrape: Flints [1.0+]
 
