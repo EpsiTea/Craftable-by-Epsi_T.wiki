@@ -1,18 +1,14 @@
 # Craftable Wiki (Crafting Recipes)
 
-# NOTE:
-**ALL OF THE CRAFTING RECIPES HERE ARE SUBJECT TO CHANGE, YOU CAN FIND RECIPES FOR ALL VERSIONS EXCEPT FOR 0.1!**
-
-**THIS WIKI MAY CONTAIN ERRORS/TYPOS, IT'S NOT FINISHED! IF YOU FIND THEM, OPEN AN ISSUE [HERE](https://github.com/Epsi1223/Fabric-Craftable-by-Epsi_T-26.X/issues)**
-
-**IF THE RECIPE DOESN'T MENTION A VERSION, IT MEANS THAT IT HAS REMAINED UNCHANGED SINCE 0.2! (IF THERE IS A PLUS SIGN NEXT TO A VERSION, IT MEANS THAT THE RECIPE IS AVAILABLE IN THAT VERSION AND ALL SUBSEQUENT VERSIONS.)**
-
-**IF YOU'RE LOOKING FOR A SPECIFIC RECIPE, PLEASE USE Ctrl + F OR THE MENU ON THE RIGHT!**
-
-**IF YOU'RE FOR LOOKING FOR HOW TO CRAFT SOMETHING (PATTERN) IT'S NOT AVAILABLE HERE AS FOR NOW, PLEASE USE [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) OR THE RECIPE BOOK!**
+# Note:
+- **Subject to change:** Recipes listed here cover all versions except 0.1 and may change in future updates.
+- **Work in progress:** If you spot any errors or typos, please report them [here](https://github.com/Epsi1223/Fabric-Craftable-by-Epsi_T-26.X/issues).
+- **Version tags:** Recipes without a version tag have stayed the same since 0.2. A `+` next to a version means it works in that version and all newer ones.
+- **Navigation:** Use `Ctrl + F` or the menu on the right to find specific recipes.
+- **Crafting patterns:** Crafting grid layouts aren't shown here yet—please check the in-game Recipe Book or [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) for exact patterns.
 
 # Chainmail Armor
-**iron chains** 
+Just use **iron chains** like you normally would to craft armor.
 
 # Food
 ### Enchanted Golden Apple
@@ -205,7 +201,9 @@ Shelter: Oak Planks
 
 Skull: Bone Meal
 
-Scrape: Copper Axes
+Scrape: Copper Axes [before 1.0]
+
+Scrape: Flints [1.0+]
 
 Snort: Torchflower Seeds
 
@@ -240,7 +238,7 @@ _By "Small Decorative Item" I mean "blocks" (because technically they aren't blo
 ### Sea Pickle (count: 2)
 1 Cactus, 1 Glow Ink Sac
 ### Small Dripleaf (count: 2)
-1 Big Drepleaf, 1 Shears
+1 Big Dripleaf, 1 Shears
 ### Big Dripleaf
 2 Small Dripleaves
 ### Large Fern
@@ -272,10 +270,11 @@ You can recolor any tulip using the respective dye color!
 # Infested Blocks
 You can turn any available block (doesn't support modded ones) to its infested variant using 1 spider eye + respective block. [0.2-0.3]
 
-You can turn any avaible block (doesn't support modded ones) to its infested variant using 8 fermented spider eyes + respective block [0.4+]
+You can turn any available block (doesn't support modded ones) to its infested variant using 8 fermented spider eyes + respective block [0.4+]
 
 # Raw Blocks
-You can smelt raw blocks into its normal variants!
+You can smelt raw blocks into their normal variants!
+And, you can smelt damaged anvil into an iron block!
 
 # Leather
 1 Rotten Flesh (Smelting)
