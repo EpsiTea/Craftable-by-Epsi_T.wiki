@@ -5,7 +5,7 @@
 - **Work in progress:** If you spot any errors or typos, please report them [here](https://github.com/Epsi1223/Fabric-Craftable-by-Epsi_T-26.X/issues).
 - **Version tags:** Recipes without a version tag have stayed the same since 0.2. A `+` next to a version means it works in that version and all newer ones.
 - **Navigation:** Use `Ctrl + F` or the menu on the right to find specific recipes.
-- **Crafting patterns:** Crafting grid layouts aren't shown here yet—please check the in-game Recipe Book or [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) for exact patterns.
+- **Crafting patterns:** Crafting grid layouts aren't shown here yet—please check the in-game Recipe Book or [JEI](https://modrinth.com/mod/jei) for exact patterns.
 
 # Chainmail Armor
 Just use **iron chains** like you normally would to craft armor.
